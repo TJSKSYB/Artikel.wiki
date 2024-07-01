@@ -1,0 +1,28 @@
+Tahukah Kamu bahwa Tuhan sudah memberikan Roh-Nya atau Hidup-Nya kepada manusia bahkan sejak ketika Ia menciptakan Adam pertama kali?
+
+Ya, bukan hanya pada saat Tuhan Yesus turun ke dunia saja , Ia memberikan Roh atau dengan kata lain Hidup-Nya kepada Manusia.
+
+Kalau tentang Tuhan memberikan atau menghembuskan nafasnya kepada Adam mungkin sudah banyak yang tahu, ya?
+
+Ini artikel akan menjelaskan tentang Tuhan memberikan Roh-Nya atau Hidup-Nya kepada Manusia pertama, yaitu Adam. Mari Kita mulai.
+
+
+Tuhan berkata tubuh tidak berguna tapi Roh lah yang memberi hidup pada Injil di Kitab Yoh 6:33.
+
+Jadi Rohlah yang memberi hidup. Ini boleh Kita sebut fakta pertama, yang akan kita acu pada pembahasan dibawah.
+
+Nah, Tuhan menghembuskan nafas kehidupan ke hidung Adam (Kej 2:27). Nafas itu membuat hidup Adam. Berarti Nafas itu adalah Roh, karena Rohlah yang memberi hidup, sesuai dengan fakta pertama diatas. Saya ulang sekali lagi, berarti Nafas itu adalah Roh. Jika Nafas yang diberikan kepada Adam itu adalah berasal dari Tuhan, maka Nafas itu berasal dari Tuhan. Dengan kata lain, jika Roh yang diberikan kepada Adam itu adalah Roh berasal dari Tuhan, maka Roh itu berasal dari Tuhan. Jika Roh yang diberikan dari Adam itu adalah dari Tuhan maka Roh yang diberikan kepada Adam itulah yang membuat Tuhan Hidup, sesuai dengan fakta pertama diatas. Jika Tuhan memberikan kepada Manusia apa yang membuat-Nya hidup, bukankah itu sama juga berarti Tuhan memberikan Hidup-Nya kepada manusia? Juga, sebagai tambahan coba baca Kej 6:3, disitu Tuhan dengan tegas mengatakah Roh Tuhan lah yang ada di dalam manusia, berarti sama saja Hidup Tuhanlah yang ada di dalam Manusia. Karena Roh memberi hidup, sesuai dengan fakta pertama diatas.
+
+Timbul pertanyaan, Jika Tuhan memberikan Rohnya kepada Adam, bukankah Tuhan akan kehilangan Roh? Jawaban pertanyaan ini adalah: Jika Tuhan Yesus bisa memberikan Hidupnya (dengan kata lain Roh-Nya) kepada seluruh umat manusia, maka Tuhan tidak akan kehabisan Roh jika Ia memberikan-Nya hanya kepada satu orang Manusia, yaitu Adam.
+
+Analogi lain, misalnya: Yang membuat suatu perusahaan hidup atau beroperasi adalah uang. Jika perusahaan itu dirampok uangnya atau dikorupsi, bukankah itu juga berarti perusahaan itu dirampas hidupnya, sehingga beresiko mati atau berhenti beroperasi? Tapi tidak dengan Tuhan. Tuhan tidak akan mati mesi Roh-Nya diberikan. Terbukti begitu banyaknya manusia hingga hari ini.
+
+Maka, dengan demikian, Tuhan menghembuskan Roh-Nya atau Hidup-Nya kedalam Manusia atau dengan kata lain Tuhan memberikan Roh-Nya atau Hidupnya kepada Manusia, sejak Ia menciptakan Adam.
+
+Dan, ini juga dilakukan kedua kali oleh Tuhan Kita, Tuhan Yesus Kristus. Ia juga memberikan Hidup-Nya sebagai tebusan kepada Dosa Manusia. Ini juga berarti, Tuhan Yesus juga memberikan Roh-Nya sebagai tebusan kepada dosa Manusia.
+
+Tidak, Kamu tidak bermimpi. Hidup didalam mu adalah Hidup Tuhan. Roh di dalammu adalah Roh Tuhan.
+
+Jika demikian, bukankah Kita harus berkata, "Terimakasih untuk sedang mencintai Ku, Tuhan. Kamu sudah memberikan Roh atau Hidup-Mu bagi Ku?" Dan haruskah Kita menggunakan dengan sia-sia atau menyia-nyiakan kedua Roh dan Hidup Tuhan yang diberikan Tuhan itu sendiri kepada Kita?
+
+TJSKSYB, 2024.
