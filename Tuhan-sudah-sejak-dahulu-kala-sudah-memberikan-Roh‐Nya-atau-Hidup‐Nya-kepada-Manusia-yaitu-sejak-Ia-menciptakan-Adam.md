@@ -14,7 +14,7 @@ Tuhan berkata tubuh tidak berguna tapi Roh lah yang memberi hidup pada Injil di 
 
 Jadi Rohlah yang memberi hidup. 
 
-Nah, Tuhan menghembuskan nafas kehidupan ke hidung Adam (Kej 2:27). Maka, Nafas itu membuat Adam hidup, berarti Nafas itu adalah Roh dan Roh itu dari Tuhan, maka Roh itu tadinya memberi Hidup kepada Tuhan dan dengan memberikan Roh itu kepada Adam, Tuhan juga sama saja memberi Hidup-Nya kepada Adam.
+Nah, Tuhan menghembuskan nafas kehidupan ke hidung Adam (Kej 2:27). Maka, Nafas itu membuat Adam hidup. Berarti Nafas itu adalah Roh dan Roh itu berasal dari Tuhan. Maka Roh itu tadinya memberi Hidup kepada Tuhan sebelum diberikan kepada Adam. Kemudian dengan memberikan Roh itu kepada Adam, Tuhan juga sama saja memberi Hidup-Nya kepada Adam.
 
 
 Sekarang penjelasan panjangnya, 
@@ -23,7 +23,7 @@ Tuhan berkata tubuh tidak berguna tapi Roh lah yang memberi hidup pada Injil di 
 
 Jadi Rohlah yang memberi hidup. Ini boleh Kita sebut fakta pertama dan Kita ingat. Fakta ini akan kita acu beberapa kali pada pembahasan dibawah.
 
-Nah, Tuhan menghembuskan nafas kehidupan ke hidung Adam (Kej 2:27). Nafas itu membuat hidup Adam. Berarti Nafas itu adalah Roh, karena Rohlah yang memberi hidup, sesuai dengan fakta pertama diatas. S
+Nah, Tuhan menghembuskan nafas kehidupan ke hidung Adam (Kej 2:27). Nafas itu membuat hidup Adam. Berarti Nafas itu adalah Roh, karena Rohlah yang memberi hidup, sesuai dengan fakta pertama diatas. 
 
 Jika Nafas yang diberikan kepada Adam itu adalah berasal dari Tuhan, maka, ya Nafas itu berasal dari Tuhan. Dan, maka sesuai dengan fakta pertama diatas, kata Nafas disubstitusikan dengan kata Roh, maka Roh lah yang ditiupkan atau diberikan kepada Adam melalui hidungnya dan Roh itu berasal dari Tuhan.
  
