@@ -15,18 +15,18 @@ Tuhan berkata tubuh tidak berguna tapi Roh lah yang memberi hidup pada Injil di 
 Jadi Rohlah yang memberi hidup. Ini boleh Kita sebut fakta pertama, yang akan kita acu beberapa kali pada pembahasan dibawah.
 
 Nah, Tuhan menghembuskan nafas kehidupan ke hidung Adam (Kej 2:27). 
+
 Nafas itu membuat hidup Adam. Berarti Nafas itu adalah Roh, karena Rohlah yang memberi hidup, sesuai dengan fakta pertama diatas. Saya ulang sekali lagi, berarti Nafas itu adalah Roh. 
-Jika Nafas yang diberikan kepada Adam itu adalah berasal dari Tuhan, maka Nafas itu berasal dari Tuhan. 
 
-Dan, maka sesuai dengan fakta pertama diatas, Roh yang diberikan kepada Adam itu adalah Roh berasal dari Tuhan, maka Roh itu berasal dari Tuhan.
+Jika Nafas yang diberikan kepada Adam itu adalah berasal dari Tuhan, maka, ya Nafas itu berasal dari Tuhan. Dan, maka sesuai dengan fakta pertama diatas, Nafas disubstitusikan dengan kata Roh, maka Roh yang diberikan kepada Adam dan adalah Roh itu berasal dari Tuhan.
  
-Jika Roh yang diberikan dari Adam itu tadinya ada pada Tuhan, maka Roh itu tadinya memberi Hidup kepada Tuhan. 
+Jika Roh yang diberikan dari Adam itu tadinya ada pada Tuhan, maka Roh itu tadinya memberi Hidup pada Tuhan. 
 
-Dan, jika Roh itu diberikan kepada Adam dari Tuhan, maka Hidup itu diberikan dari Tuhan kepada Tuhan. 
+Dan, jika Roh itu kemudian diberikan kepada Adam dari Tuhan, maka Roh itu keluar dari Tuhan dan diberikan dari Tuhan kepada Tuhan. 
 
-adalah dari Tuhan, maka Roh itu memberi hidup kepada Tuhan dan diberikan-Nya kepada Adam, sesuai dengan fakta pertama diatas. 
-Jika Tuhan memberikan kepada Manusia apa yang memberi-Nya hidup, bukankah itu sama juga berarti Tuhan memberikan Hidup-Nya kepada manusia? 
-Juga, sebagai tambahan coba baca Kej 6:3, disitu Tuhan dengan tegas mengatakah Roh Tuhan lah yang ada di dalam manusia, berarti sama saja Hidup Tuhanlah yang ada di dalam Manusia. Karena Roh memberi hidup, sesuai dengan fakta pertama diatas.
+Dengan demikian juga hidup dari Tuhan keluar dari Tuhan dan diberikan kepada Adam.
+
+Sebagai tambahan coba baca Kej 6:3, disitu Tuhan dengan tegas mengatakah Roh Tuhan lah yang ada di dalam manusia, berarti sama saja Hidup Tuhanlah yang ada di dalam Manusia. Karena Roh memberi hidup, sesuai dengan fakta pertama diatas.
 
 Timbul pertanyaan, Jika Tuhan memberikan Rohnya kepada Adam, bukankah Tuhan akan kehilangan Roh? Jawaban pertanyaan ini adalah: Jika Tuhan Yesus bisa memberikan Hidupnya (dengan kata lain Roh-Nya) kepada seluruh umat manusia, maka Tuhan tidak akan kehabisan Roh jika Ia memberikan-Nya hanya kepada satu orang Manusia, yaitu Adam.
 
