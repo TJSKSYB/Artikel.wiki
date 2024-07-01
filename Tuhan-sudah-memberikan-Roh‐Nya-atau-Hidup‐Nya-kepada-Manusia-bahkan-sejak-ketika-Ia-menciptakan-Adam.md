@@ -24,7 +24,11 @@ Jika Roh yang diberikan dari Adam itu tadinya ada pada Tuhan, maka Roh itu tadin
 
 Dan, jika Roh itu kemudian diberikan kepada Adam dari Tuhan, maka Roh itu keluar dari Tuhan dan diberikan dari Tuhan kepada Adam. 
 
-Dengan demikian juga Hidup dari Tuhan keluar dari Tuhan dan diberikan kepada Adam.
+Dengan kata lain Pemberi Hidup itu Tuhan keluar dari Tuhan dan diberikan kepada Adam.
+
+Dengan bahasa lainnya, Hidup Tuhan keluar dari Tuhan, diberikan kepada Adam.
+
+Kalau boleh Saya reka apa yang mungkin dikatakan Tuhan ketika Ia menghembuskan nafas ke hidung Adam, kurang lebih adalah: "Ku berikan Hidup-Ku kepadamu Adam. Hiduplah".
 
 Sebagai tambahan coba baca Kej 6:3, disitu Tuhan dengan tegas mengatakah Roh Tuhan lah yang ada di dalam manusia, berarti sama saja Hidup Tuhanlah yang ada di dalam Manusia. Karena Roh memberi hidup, sesuai dengan fakta pertama diatas.
 
@@ -34,7 +38,7 @@ Analogi lain, misalnya: Yang membuat suatu perusahaan hidup atau beroperasi adal
 
 Maka, dengan demikian, Tuhan menghembuskan Roh-Nya atau Hidup-Nya kedalam Manusia atau dengan kata lain Tuhan memberikan Roh-Nya atau Hidupnya kepada Manusia, sejak Ia menciptakan Adam.
 
-Kalau boleh Saya reka apa yang mungkin dikatakan Tuhan ketika Ia menghembuskan nafas ke hidung Adam, kurang lebih adalah: "Ku berikan Hidup-Ku kepadamu Adam. Hiduplah".
+
 
 Dan, ini juga dilakukan kedua kali oleh Tuhan Kita, Tuhan Yesus Kristus. Ia juga memberikan Hidup-Nya sebagai tebusan kepada Dosa Manusia. Ini juga berarti, Tuhan Yesus juga memberikan Roh-Nya sebagai tebusan kepada dosa Manusia.
 
