@@ -29,8 +29,10 @@ Maka, dengan demikian, Tuhan menghembuskan Roh-Nya atau Hidup-Nya kedalam Manusi
 
 Dan, ini juga dilakukan kedua kali oleh Tuhan Kita, Tuhan Yesus Kristus. Ia juga memberikan Hidup-Nya sebagai tebusan kepada Dosa Manusia. Ini juga berarti, Tuhan Yesus juga memberikan Roh-Nya sebagai tebusan kepada dosa Manusia.
 
-Tidak, Kamu tidak bermimpi. Hidup didalam mu adalah Hidup Tuhan. Roh di dalammu adalah Roh Tuhan.
+Jadi, hidupmu itu adalah hidup Tuhan dan Roh mu itu adalah Roh Tuhan. Tidak, Kamu tidak bermimpi. Hidup didalam mu adalah Hidup Tuhan. Roh di dalammu adalah Roh Tuhan.
 
-Jika demikian, bukankah Kita harus berkata, "Terimakasih untuk sedang mencintai Ku, Tuhan. Kamu sudah memberikan Roh atau Hidup-Mu bagi Ku?" Dan haruskah Kita menggunakan dengan sia-sia atau menyia-nyiakan kedua Roh dan Hidup Tuhan yang diberikan Tuhan itu sendiri kepada Kita?
+Jika demikian, bukankah Kita harus berkata, "Terimakasih karena mencintai Ku, Tuhan. Kamu sudah memberikan Roh atau Hidup-Mu bagi Ku?" 
+
+Dan haruskah Kita menggunakan dengan sia-sia atau menyia-nyiakan kedua Roh dan Hidup Tuhan yang diberikan Tuhan itu sendiri kepada Kita?
 
 TJSKSYB, 2024.
