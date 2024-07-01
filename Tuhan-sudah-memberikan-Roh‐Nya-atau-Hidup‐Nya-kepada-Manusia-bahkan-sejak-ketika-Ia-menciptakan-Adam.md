@@ -24,9 +24,9 @@ Jika Roh yang diberikan dari Adam itu tadinya ada pada Tuhan, maka Roh itu tadin
 
 Dan, jika Roh itu kemudian diberikan kepada Adam dari Tuhan, maka Roh itu keluar dari Tuhan dan diberikan dari Tuhan kepada Adam. 
 
-Dengan kata lain Pemberi Hidup itu Tuhan keluar dari Tuhan dan diberikan kepada Adam.
+Dengan kata lain Pemberi Hidup Tuhan itu keluar dari Tuhan dan diberikan kepada Adam.
 
-Dengan bahasa lainnya, Hidup Tuhan keluar dari Tuhan, diberikan kepada Adam.
+Dengan bahasa lainnya, Hidup Tuhan keluar dari Tuhan dan diberikan kepada Adam.
 
 Kalau boleh Saya reka apa yang mungkin dikatakan Tuhan ketika Ia menghembuskan nafas ke hidung Adam, kurang lebih adalah: "Ku berikan Hidup-Ku kepadamu Adam. Hiduplah".
 
