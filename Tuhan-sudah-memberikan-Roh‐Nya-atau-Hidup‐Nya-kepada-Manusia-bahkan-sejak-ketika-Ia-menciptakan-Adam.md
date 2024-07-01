@@ -4,7 +4,7 @@ Tahukah Kamu bahwa Tuhan sudah memberikan Roh-Nya atau Hidup-Nya kepada manusia 
 
 Ya, bukan hanya pada saat Tuhan Yesus turun ke dunia saja , Ia memberikan Roh atau dengan kata lain Hidup-Nya kepada Manusia.
 
-Kalau tentang Tuhan memberikan atau menghembuskan nafasnya kepada Adam mungkin sudah banyak yang tahu, ya? Karena itu tertulis jelas pada kitab Kej 2:27. Tapi ada makna tersirat dari ayat itu dan tidak banyak yang sudah tahu, yaitu nafas itu sendiri juga adalah Roh dan Hidup Tuhan.
+Kalau tentang Tuhan memberikan atau menghembuskan nafasnya kepada Adam mungkin sudah banyak yang tahu, ya? Karena itu tertulis jelas pada kitab Kej 2:27. Tapi ada makna tersirat dari Firman itu dan tidak banyak yang sudah tahu, yaitu nafas itu sendiri juga adalah Roh dan Hidup Tuhan.
 
 Ini artikel akan menjelaskan tentang Tuhan memberikan Roh-Nya atau Hidup-Nya kepada Manusia pertama, yaitu Adam. Mari Kita mulai.
 
