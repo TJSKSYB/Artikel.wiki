@@ -10,7 +10,6 @@ Ini artikel akan menjelaskan tentang Tuhan memberikan Roh-Nya atau Hidup-Nya kep
 
 Mari Kita mulai.
 
-
 Tuhan berkata tubuh tidak berguna tapi Roh lah yang memberi hidup pada Injil di Kitab Yoh 6:33.
 
 Jadi Rohlah yang memberi hidup. Ini boleh Kita sebut fakta pertama, yang akan kita acu beberapa kali pada pembahasan dibawah.
@@ -28,6 +27,8 @@ Timbul pertanyaan, Jika Tuhan memberikan Rohnya kepada Adam, bukankah Tuhan akan
 Analogi lain, misalnya: Yang membuat suatu perusahaan hidup atau beroperasi adalah uang. Jika perusahaan itu dirampok uangnya atau dikorupsi, bukankah itu juga berarti perusahaan itu dirampas hidupnya, sehingga beresiko mati atau berhenti beroperasi? Tapi tidak dengan Tuhan. Tuhan tidak akan mati mesi Roh-Nya diberikan. Terbukti begitu banyaknya manusia hingga hari ini.
 
 Maka, dengan demikian, Tuhan menghembuskan Roh-Nya atau Hidup-Nya kedalam Manusia atau dengan kata lain Tuhan memberikan Roh-Nya atau Hidupnya kepada Manusia, sejak Ia menciptakan Adam.
+
+Kalau boleh Saya reka apa yang mungkin dikatakan Tuhan ketika Ia menghembuskan nafas ke hidung Adam, kurang lebih: "Ku berikan Hidup-Ku kepadamu Adam. Hiduplah".
 
 Dan, ini juga dilakukan kedua kali oleh Tuhan Kita, Tuhan Yesus Kristus. Ia juga memberikan Hidup-Nya sebagai tebusan kepada Dosa Manusia. Ini juga berarti, Tuhan Yesus juga memberikan Roh-Nya sebagai tebusan kepada dosa Manusia.
 
