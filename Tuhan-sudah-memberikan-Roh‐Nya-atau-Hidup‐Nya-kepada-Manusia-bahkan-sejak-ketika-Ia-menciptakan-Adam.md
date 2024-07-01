@@ -17,8 +17,14 @@ Jadi Rohlah yang memberi hidup. Ini boleh Kita sebut fakta pertama, yang akan ki
 Nah, Tuhan menghembuskan nafas kehidupan ke hidung Adam (Kej 2:27). 
 Nafas itu membuat hidup Adam. Berarti Nafas itu adalah Roh, karena Rohlah yang memberi hidup, sesuai dengan fakta pertama diatas. Saya ulang sekali lagi, berarti Nafas itu adalah Roh. 
 Jika Nafas yang diberikan kepada Adam itu adalah berasal dari Tuhan, maka Nafas itu berasal dari Tuhan. 
-Dan, jika Roh yang diberikan kepada Adam itu adalah Roh berasal dari Tuhan, maka Roh itu berasal dari Tuhan. 
-Jika Roh yang diberikan dari Adam itu adalah dari Tuhan, maka Roh itu memberi hidup kepada Tuhan dan diberikan-Nya kepada Adam, sesuai dengan fakta pertama diatas. 
+
+Dan, maka sesuai dengan fakta pertama diatas, Roh yang diberikan kepada Adam itu adalah Roh berasal dari Tuhan, maka Roh itu berasal dari Tuhan.
+ 
+Jika Roh yang diberikan dari Adam itu tadinya ada pada Tuhan, maka Roh itu tadinya memberi Hidup kepada Tuhan. 
+
+Dan, jika Roh itu diberikan kepada Adam dari Tuhan, maka Hidup itu diberikan dari Tuhan kepada Tuhan. 
+
+adalah dari Tuhan, maka Roh itu memberi hidup kepada Tuhan dan diberikan-Nya kepada Adam, sesuai dengan fakta pertama diatas. 
 Jika Tuhan memberikan kepada Manusia apa yang memberi-Nya hidup, bukankah itu sama juga berarti Tuhan memberikan Hidup-Nya kepada manusia? 
 Juga, sebagai tambahan coba baca Kej 6:3, disitu Tuhan dengan tegas mengatakah Roh Tuhan lah yang ada di dalam manusia, berarti sama saja Hidup Tuhanlah yang ada di dalam Manusia. Karena Roh memberi hidup, sesuai dengan fakta pertama diatas.
 
