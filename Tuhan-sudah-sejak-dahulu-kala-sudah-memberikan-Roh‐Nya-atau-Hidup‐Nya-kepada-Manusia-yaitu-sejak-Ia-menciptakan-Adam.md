@@ -1,6 +1,6 @@
 ![77f2b1d49ced39ee1277ba51c47bf689](https://github.com/TJSKSYB/Artikel/assets/174284227/f9716803-f27e-42f6-9ec2-42acff5bad2f)
 
-Tahukah Kamu bahwa Tuhan sudah memberikan Roh-Nya atau Hidup-Nya kepada manusia bahkan sejak ketika Ia menciptakan Adam pertama kali?
+Tahukah Kamu bahwa Tuhan sudah sejak dahulu kala sudah memberikan Roh‐Nya atau Hidup‐Nya kepada Manusia yaitu sejak Ia menciptakan Adam pertama kali?
 
 Ya, bukan hanya pada saat Tuhan Yesus turun ke dunia saja , Ia memberikan Roh atau dengan kata lain Hidup-Nya kepada Manusia.
 
