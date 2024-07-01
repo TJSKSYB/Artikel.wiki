@@ -28,7 +28,7 @@ Analogi lain, misalnya: Yang membuat suatu perusahaan hidup atau beroperasi adal
 
 Maka, dengan demikian, Tuhan menghembuskan Roh-Nya atau Hidup-Nya kedalam Manusia atau dengan kata lain Tuhan memberikan Roh-Nya atau Hidupnya kepada Manusia, sejak Ia menciptakan Adam.
 
-Kalau boleh Saya reka apa yang mungkin dikatakan Tuhan ketika Ia menghembuskan nafas ke hidung Adam, kurang lebih: "Ku berikan Hidup-Ku kepadamu Adam. Hiduplah".
+Kalau boleh Saya reka apa yang mungkin dikatakan Tuhan ketika Ia menghembuskan nafas ke hidung Adam, kurang lebih adalah: "Ku berikan Hidup-Ku kepadamu Adam. Hiduplah".
 
 Dan, ini juga dilakukan kedua kali oleh Tuhan Kita, Tuhan Yesus Kristus. Ia juga memberikan Hidup-Nya sebagai tebusan kepada Dosa Manusia. Ini juga berarti, Tuhan Yesus juga memberikan Roh-Nya sebagai tebusan kepada dosa Manusia.
 
