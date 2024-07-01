@@ -20,7 +20,7 @@ Nafas itu membuat hidup Adam. Berarti Nafas itu adalah Roh, karena Rohlah yang m
 
 Jika Nafas yang diberikan kepada Adam itu adalah berasal dari Tuhan, maka, ya Nafas itu berasal dari Tuhan. Dan, maka sesuai dengan fakta pertama diatas, Nafas disubstitusikan dengan kata Roh, maka Roh lah yang ditiupkan atau diberikan kepada Adam melalui hidungnya dan Roh itu berasal dari Tuhan.
  
-Jika Roh yang diberikan dari Adam itu tadinya ada pada Tuhan, maka Roh itu tadinya memberi Hidup pada Tuhan. Karena sesuai fakta pertama diatas, Roh lah yang memberi hidup.
+Jika Roh yang diberikan dari Adam itu tadinya ada pada Tuhan, maka Roh itu tadinya memberi Hidup pada Tuhan. Karena sesuai fakta pertama diatas, Roh lah yang memberi hidup. Fakta diatas tetap aplikatif bahkan kepada Tuhan.
 
 Dan, jika Roh itu kemudian diberikan kepada Adam dari Tuhan, maka Roh itu keluar dari Tuhan dan diberikan dari Tuhan kepada Adam. 
 
