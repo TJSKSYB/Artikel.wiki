@@ -1,0 +1,1 @@
+Tahukah Kamu bahwa Tuhan dibangkitkan atau bangkit sendiri itu sama saja, karena Tuhan Yesus yang mengatakan bahwa Ia dan Tuhan itu sama saja.
