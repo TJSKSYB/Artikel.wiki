@@ -1,10 +1,15 @@
-Tahukah Kamu bahwa Pemberian kuasa oleh Tuhan Yesus kepada Simon Petrus pada Matius 16:7 dinyatakan atau direalisasikan atau dipenuhi pada kisah Ananias dan Safira dan bisa Kita saksikan.
+Tahukah Kamu bahwa Firman Tuhan yang mengatakan Tuhan mendirikan jemaat diatas batu karang yang tertulis pada pada Matius 16:7 adalah artinya bahwa Simon Petrus ditugaskan sebagai gembala domba-Nya adalah pemberian Kuasa oleh Tuhan Yesus kepada Simon Petrus sebagai gembala domba-Nya?
 
-Isi dari Matius 16:18-19 adalah:
+Pertama Kita baca terlebih dahulu isi dari Injil pada Matius 16:18-19 adalah:
 
 18: Dan Akupun berkata kepadamu: Engkau adalah Petrus dan di atas batu karang ini Aku akan mendirikan jemaat  dan alam maut tidak akan menguasainya.
 
 19: Kepadamu akan Kuberikan kunci Kerajaan Sorga. Apa yang kauikat di dunia ini akan terikat di sorga dan apa yang kaulepaskan di dunia ini akan terlepas di sorga."
+
+
+dinyatakan atau direalisasikan atau dipenuhi pada kisah Ananias dan Safira dan bisa Kita saksikan.
+
+
 
 Di ayat ini dikatakan bahwa:
 1. Tuhan akan mendirikan jemaat diatas batu karang atau juga diatas Petrus. Diatas batu karang, artinya ada 2 yaitu:
