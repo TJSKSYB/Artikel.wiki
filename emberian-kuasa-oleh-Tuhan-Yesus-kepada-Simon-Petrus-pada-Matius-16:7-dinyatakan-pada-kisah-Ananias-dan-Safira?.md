@@ -11,7 +11,9 @@ Di ayat ini dikatakan bahwa:
 1. Diatas Petruslah jemaat itu didirikan, karena nama Petrus artinya Batu Karang. Ini artinya Petrus akan menjadi penatua jemaat kelak. Karena kalimat: diatas Petrus artinya, Petrus yang menopang, mengatur, dll. Jemaat itu, yang memang demikian adanya kelak terjadi setelah Tuhan Yesus naik ke Sorga.
 2. Artinya jemaat itu akan menjadi jemaat yang kuat yang mendengarkan Perkataan Tuhan Yesus dan melakukan kehendak-Nya. Baca Matius 7:24 untuk mendapatkan defenisi rumah diatas batu:
 
-"Setiap orang yang mendengar perkataan-Ku ini dan melakukannya, ia sama dengan orang yang bijaksana, yang mendirikan rumahnya di atas batu.
+7:24: "Setiap orang yang mendengar perkataan-Ku ini dan melakukannya, ia sama dengan orang yang bijaksana, yang mendirikan rumahnya di atas batu.
+
+7:25: Kemudian turunlah hujan dan datanglah banjir, lalu angin melanda rumah itu, tetapi rumah itu tidak rubuh sebab didirikan di atas batu.
 
 2. Alam maut (bhs. Inggris: Gate of hell) tidak akan menguasainya. Artinya jemaat itu tidak akan bisa dikalahkan, digagahi gerbang neraka atau tempat kebinasaan. 
 
