@@ -9,7 +9,7 @@ Isi dari Matius 16:18-19 adalah:
 Di ayat ini dikatakan bahwa:
 1. Tuhan akan mendirikan jemaat diatas batu karang atau juga diatas Petrus. Diatas batu karang, artinya ada 2 yaitu:
 1. Diatas Petruslah jemaat itu didirikan, karena nama Petrus artinya Batu Karang. Ini artinya Petrus akan menjadi penatua jemaat kelak. Karena kalimat: diatas Petrus artinya, Petrus yang menopang, mengatur, dll. Jemaat itu, yang memang demikian adanya kelak terjadi setelah Tuhan Yesus naik ke Sorga.
-2. Artinya jemaat itu akan menjadi jemaat yang kuat yang mendengarkan Perkataan Tuhan Yesus dan melakukan kehendak-Nya. Baca
+2. Artinya jemaat itu akan menjadi jemaat yang kuat yang mendengarkan Perkataan Tuhan Yesus dan melakukan kehendak-Nya. Baca Matius 7:24 untuk mendapatkan defenisi rumah diatas batu:
 
 "Setiap orang yang mendengar perkataan-Ku ini dan melakukannya, ia sama dengan orang yang bijaksana, yang mendirikan rumahnya di atas batu.
 
