@@ -1,4 +1,4 @@
-Tahukah Kamu bahwa Pemberian kuasa oleh Tuhan Yesus kepada Simon Petrus pada Matius 16:7 dinyatakan pada kisah Ananias dan Safira?
+Tahukah Kamu bahwa Pemberian kuasa oleh Tuhan Yesus kepada Simon Petrus pada Matius 16:7 dinyatakan atau direalisasikan atau dipenuhi pada kisah Ananias dan Safira dan bisa Kita saksikan.
 
 Isi dari Matius 16:18-19 adalah:
 
@@ -7,10 +7,13 @@ Isi dari Matius 16:18-19 adalah:
 19: Kepadamu akan Kuberikan kunci Kerajaan Sorga. Apa yang kauikat di dunia ini akan terikat di sorga dan apa yang kaulepaskan di dunia ini akan terlepas di sorga."
 
 Di ayat ini dikatakan bahwa:
-1. Tuhan akan mendirikan jemaat diatas batu karang atau juga diatas Petrus. Diatas batu karang, artinya diatas Petruslah jemaat itu didirikan, karena nama Petrus artinya Batu Karang. Ini artinya Petrus akan menjadi penatua jemaat kelak. Karena kalimat: diatas Petrus artinya, Petrus yang menopang, mengatur, dll. Jemaat itu, yang memang demikian adanya kelak terjadi setelah Tuhan Yesus naik ke Sorga.
-2. Alam maut (bhs. Inggris: Gate of hell) tidak akan menguasainya. Artinya jemaat itu tidak akan bisa dikalahkan, digagahi gerbang neraka atau tempat kebinasaan. Artinya jemaat itu akan menjadi jemaat yang kuat yang mendengarkan Perkataan Tuhan Yesus dan melakukan kehendak-Nya. Baca
+1. Tuhan akan mendirikan jemaat diatas batu karang atau juga diatas Petrus. Diatas batu karang, artinya ada 2 yaitu:
+1. Diatas Petruslah jemaat itu didirikan, karena nama Petrus artinya Batu Karang. Ini artinya Petrus akan menjadi penatua jemaat kelak. Karena kalimat: diatas Petrus artinya, Petrus yang menopang, mengatur, dll. Jemaat itu, yang memang demikian adanya kelak terjadi setelah Tuhan Yesus naik ke Sorga.
+2. Artinya jemaat itu akan menjadi jemaat yang kuat yang mendengarkan Perkataan Tuhan Yesus dan melakukan kehendak-Nya. Baca
 
 "Setiap orang yang mendengar perkataan-Ku ini dan melakukannya, ia sama dengan orang yang bijaksana, yang mendirikan rumahnya di atas batu.
+
+2. Alam maut (bhs. Inggris: Gate of hell) tidak akan menguasainya. Artinya jemaat itu tidak akan bisa dikalahkan, digagahi gerbang neraka atau tempat kebinasaan. 
 
 3. Tuhan memberi kuasa kepada Petrus. Kepadamu akan Kuberikan kunci Kerajaan Sorga. Apa yang kauikat di dunia ini akan terikat di sorga dan apa yang kaulepaskan di dunia ini akan terlepas di sorga artinya, Petrus bebas:
 
