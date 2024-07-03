@@ -8,7 +8,8 @@ Isi dari Matius 16:18-19 adalah:
 
 Di ayat ini dikatakan bahwa:
 1. Diatas batu karang, artinya diatas Petruslah jemaat itu didirikan, karena nama Petrus artinya Batu Karang. Ini artinya Petrus akan menjadi penatua jemaat kelak. Karena kalimat: diatas Petrus artinya, Petrus yang menopang, mengatur, dll. Jemaat itu, yang memang demikian adanya kelak terjadi setelah Tuhan Yesus naik ke Sorga.
-2. Alam maut (bhs. Inggris: Gate of hell) tidak akan menguasainya. Artinya jemaat itu tidak akan bisa dikalahkan, digagahi gerbang neraka atau tempat kebinasaan. Artinya jemaat itu akan menjadi jemaat yang baik.
+2. Alam maut (bhs. Inggris: Gate of hell) tidak akan menguasainya. Artinya jemaat itu tidak akan bisa dikalahkan, digagahi gerbang neraka atau tempat kebinasaan. Artinya jemaat itu akan menjadi jemaat yang kuat yang melakukan kehendak Tuhan. Ingat Tuhan memerintahkan untuk Kita mendirikan rumah diatas batu karang, agar ketika badai datang, rumah kita 
+
 3. Kepadamu akan Kuberikan kunci Kerajaan Sorga. Apa yang kauikat di dunia ini akan terikat di sorga dan apa yang kaulepaskan di dunia ini akan terlepas di sorga artinya, Petrus bebas:
 3.1 memasukkan orang ke neraka atau dilepaskan di dunia) 
 3.2 surga di ikat di dunia), seperi Ananias dan Safira yang dikirim ke neraka, yang artinya mereka dilepaskan dari sorga.
