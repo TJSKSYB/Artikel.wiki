@@ -15,7 +15,7 @@ Di ayat ini dikatakan bahwa:
 
 7:25: Kemudian turunlah hujan dan datanglah banjir, lalu angin melanda rumah itu, tetapi rumah itu tidak rubuh sebab didirikan di atas batu.
 
-2. Alam maut (bhs. Inggris: Gate of hell) tidak akan menguasainya. Artinya jemaat itu tidak akan bisa dikalahkan, digagahi gerbang neraka atau tempat kebinasaan. 
+2. Alam maut (bhs. Inggris: Gate of hell) tidak akan menguasainya. Artinya jemaat itu tidak akan bisa dikalahkan, digagahi gerbang neraka atau tempat kebinasaan. Artinya digagahi disini: ditipu, diperdaya, diserongkan, dialihkan ke injil atau Tuhan yang lain.
 
 3. Tuhan memberi kuasa kepada Petrus. Kepadamu akan Kuberikan kunci Kerajaan Sorga. Apa yang kauikat di dunia ini akan terikat di sorga dan apa yang kaulepaskan di dunia ini akan terlepas di sorga artinya, Petrus bebas:
 
