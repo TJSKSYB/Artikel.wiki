@@ -1,4 +1,6 @@
-Tahukah Kamu bahwa Tuhan dibangkitkan atau bangkit sendiri itu sama saja, karena Tuhan Yesus yang mengatakan bahwa Ia dan Tuhan itu satu.
+Tahukah Kamu bahwa Tuhan dibangkitkan atau bangkit sendiri itu sama saja, karena Tuhan Yesus yang mengatakan bahwa Ia dan Tuhan itu satu yaitu pada Yoh 10:30. Berikut isinya:
+
+Yoh 10:30 Aku dan Bapa adalah satu
 
 Kita tahu bahwa ada 2 perbedaan cara pandang yaitu antara Simon Petrus dan Paulus terhadap Yohanes. 
 1. Simon Petrus dan Paulus mengatakan, Yesus dibangkitkan, 
