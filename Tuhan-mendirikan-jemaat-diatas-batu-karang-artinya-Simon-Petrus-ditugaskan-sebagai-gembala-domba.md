@@ -17,7 +17,14 @@ Jadi, gelar batu karang itu adalah istilah bukan benda fisik, yang diberikan kep
 Alam maut disini jika di terjemahkan ke dalam bahasa inggris menurut versi KJV adalah: gate of hell. 
 Menguasai disini jika di terjemahkan ke dalam bahasa inggris menurut versi KJV adalah: prevail, yang artinya menyerong atau menggagahi. Arti dari Firman ini adalah tempat neraka tidak akan bisa menang atas jemaat ini. Buktinya: para ahli taurat tidak bisa menguasai Simon untuk menyuruhnya bungkam dan tidak memberitakan kesaksian tentang Tuhan Yesus.
 
-3. 
+3. Penjelasan ayat 19: Kepadamu akan Kuberikan kunci Kerajaan Sorga. Apa yang kauikat di dunia ini akan terikat di sorga dan apa yang kaulepaskan di dunia ini akan terlepas di sorga.
+
+Ini artinya Simon bisa memasukkan ke Sorga atau ke neraka siapa saja. Bukti nyata: Ananias dan Safira.
+
+Oke, sekian saja penjelasan pada artikel ini.
+
+Salam Kasih,
+TJSKSYB
 
 
 Saya dulu tidak tahu tentang arti Firman pada Matius 16:7. Saya coba mengartikan-Nya dengan pikiran Saya tidak bisa-bisa. Karena Saya tidak tahu apa-apa tentang Simon Petrus. Tapi Saya sangat ingin mengetahui arti Firman ini.
