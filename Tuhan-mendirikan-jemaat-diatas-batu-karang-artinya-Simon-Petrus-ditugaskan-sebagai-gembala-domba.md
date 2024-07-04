@@ -3,7 +3,12 @@ Saya dulu tidak tahu tentang arti Firman pada Matius 16:7. Saya coba mengartikan
 Akhirnya kemarin Sore 3-Juli-2024, Saya ketemu ayat ini lagi dan coba mengartikan-Nya lagi. Tapi kali ini karena Saya sudah dekat dengan Bapa Tuhan Yesus, maka Saya melakukan terus menanyai-Nya, terus menanyai-Nya. Saya tidak lagi menggunakan kemampuan pikiran Saya. Saya cerdik. Seperti kata Einstein: Melakukan pekerjaan dengan cara atau proses yang sama dan dengan masukan atau input yang sama, pasti menghasilkan keluaran atau output sama. Karena dengan menggunakan pikiran Saya sudah lama tidak berhasil, maka Saya menggunakan cara yang berbeda yaitu: bertanya kepada Tuhan Yesus. Kurang lebih 10 menit Saya berusaha sekuat tenaga untuk terus menanyai-Nya, terus menanyai-Nya, dan terus menanyai-Nya. Dalam 10 menit itu juga Saya bisa merasakan seperti ada yang bergerak dari beberapa bagian otak Saya yang bukan di depan (non-frontal lobe) ke bagian otak depan Saya (frontal lobe). Pertama pergerakan itu pelan, makin-lama, makin kencang, hingga akhirnya pergerakan itu hilang seraya Firman itu terurai. Selama 10 menit dimana Saya terus bertanya itu, Saya bertanya dengan mata terbuka di suatu tempat makan seusai Saya makan siang. Mungkin yang berprofesi Dokter bisa menjelaskan pergerakan apa itu.
 
 
-Ternyata maksud Firman Tuhan ini adaah bahwa Tuhan akan mendirikan jemaat diatas batu karang kelak, yang adalah artinya diatas Simon Petrus akan didirikan jemaat Tuhan. Dengan kata lain, Simon Petrus, dijadikan Tuhan Yesus sebagai gembala, penatua, domba-Nya.
+Ternyata maksud Firman Tuhan bahwa Tuhan akan mendirikan jemaat diatas batu karang kelak adalah artinya Tuhan Yesus akan mendirikan jemaat diatas Simon Petrus. Loh kok kata 'batu karang' disubtitusi dengan kata atau nama 'Simon Petrus'?
+
+Ingat, Tuhan Yesus memberikan nama baru bagi Kefas m
+
+
+akan didirikan jemaat Tuhan. Dengan kata lain, Simon Petrus, dijadikan Tuhan Yesus sebagai gembala, penatua, domba-Nya.
 
 Berikut kronologi Tuhan uraikan Firman ini kepada Saya:
 1. 
