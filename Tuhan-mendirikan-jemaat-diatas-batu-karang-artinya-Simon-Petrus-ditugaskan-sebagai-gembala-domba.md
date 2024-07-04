@@ -15,7 +15,7 @@ Jadi, gelar batu karang itu adalah istilah bukan benda fisik, yang diberikan kep
 
 2. Ayat 18-b: dan alam maut tidak akan menguasainya.
 Alam maut disini jika di terjemahkan ke dalam bahasa inggris menurut versi KJV adalah: gate of hell. 
-Menguasai disini jika di terjemahkan ke dalam bahasa inggris menurut versi KJV adalah: prevail, yang artinya menyerong atau menggagahi. Arti dari Firman ini adalah tempat neraka tidak akan bisa menang atas jemaat ini.
+Menguasai disini jika di terjemahkan ke dalam bahasa inggris menurut versi KJV adalah: prevail, yang artinya menyerong atau menggagahi. Arti dari Firman ini adalah tempat neraka tidak akan bisa menang atas jemaat ini. Buktinya: para ahli taurat tidak bisa menguasai Simon untuk menyuruhnya bungkam dan tidak memberitakan kesaksian tentang Tuhan Yesus.
 
 3. 
 
