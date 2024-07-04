@@ -1,6 +1,8 @@
 Ayat yang akan dibahas di Artikel ini adalah Matius 16:17-18:
 
-Kata Yesus kepadanya: ”Berbahagialah engkau Simon bin Yunus sebab bukan manusia yang menyatakan itu kepadamu, melainkan Bapa-Ku yang di sorga. 18Dan Aku pun berkata kepadamu: Engkau adalah Petrus dan di atas batu karang ini Aku akan mendirikan jemaat-Ku dan alam maut tidak akan menguasainya. 19 Kepadamu akan Kuberikan kunci Kerajaan Sorga. Apa yang kauikat di dunia ini akan terikat di sorga dan apa yang kaulepaskan di dunia ini akan terlepas di sorga.”
+17: Kata Yesus kepadanya: ”Berbahagialah engkau Simon bin Yunus sebab bukan manusia yang menyatakan itu kepadamu, melainkan Bapa-Ku yang di sorga. 
+18 Dan Aku pun berkata kepadamu: Engkau adalah Petrus dan di atas batu karang ini Aku akan mendirikan jemaat-Ku dan alam maut tidak akan menguasainya.
+19 Kepadamu akan Kuberikan kunci Kerajaan Sorga. Apa yang kauikat di dunia ini akan terikat di sorga dan apa yang kaulepaskan di dunia ini akan terlepas di sorga.”
 
 Saya dulu tidak tahu tentang arti Firman pada Matius 16:7. Saya coba mengartikan-Nya dengan pikiran Saya tidak bisa-bisa. Karena Saya tidak tahu apa-apa tentang Simon Petrus. Tapi Saya sangat ingin mengetahui arti Firman ini.
 
