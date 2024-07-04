@@ -3,7 +3,7 @@ Ayat yang akan dibahas di Artikel ini adalah Matius 16:18-19:
 18 Dan Aku pun berkata kepadamu: Engkau adalah Petrus dan di atas batu karang ini Aku akan mendirikan jemaat-Ku dan alam maut tidak akan menguasainya.
 19 Kepadamu akan Kuberikan kunci Kerajaan Sorga. Apa yang kauikat di dunia ini akan terikat di sorga dan apa yang kaulepaskan di dunia ini akan terlepas di sorga.”
 
-Oke, langkah pemahamannya sebagai berikut:
+Oke, untuk memahaminya, Kita akan membagi Firman kedalam 3 bagian dan menjelaskannya, yaitu sebagai berikut:
 1. Ayat 18-a: Dan Aku pun berkata kepadamu: Engkau adalah Petrus dan di atas batu karang ini Aku akan mendirikan jemaat-Ku
 Ini artinya diatas Petrus, yang diberi gelar baru: batu karang, akan didirikan jemaat Tuhan kelak. Kenapa gelarnya: harus batu karang? Tuhan mengajari Saya bahwa, ini ada hubungan dengan Firman yang dikatakan Tuhan Yesus di Matius 6:24-26:
 
