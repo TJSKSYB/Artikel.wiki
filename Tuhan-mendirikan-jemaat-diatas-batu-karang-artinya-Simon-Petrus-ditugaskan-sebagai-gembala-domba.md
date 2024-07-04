@@ -21,6 +21,8 @@ Menguasai disini jika di terjemahkan ke dalam bahasa inggris menurut versi KJV a
 
 Ini artinya Simon bisa memasukkan ke Sorga atau ke neraka siapa saja. Bukti nyata: Ananias dan Safira.
 
+Sekarang setelah penjelasan Firman itu, Kita tentu ingin tahu apakah rencana Tuhan Yesus tergenapi atau terjadi?
+
 Oke, sekian saja penjelasan pada artikel ini.
 
 Salam Kasih,
