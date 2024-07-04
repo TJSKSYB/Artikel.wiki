@@ -1,6 +1,5 @@
-Ayat yang akan dibahas di Artikel ini adalah Matius 16:17-18:
+Ayat yang akan dibahas di Artikel ini adalah Matius 16:18-19:
 
-17: Kata Yesus kepadanya: ”Berbahagialah engkau Simon bin Yunus sebab bukan manusia yang menyatakan itu kepadamu, melainkan Bapa-Ku yang di sorga. 
 18 Dan Aku pun berkata kepadamu: Engkau adalah Petrus dan di atas batu karang ini Aku akan mendirikan jemaat-Ku dan alam maut tidak akan menguasainya.
 19 Kepadamu akan Kuberikan kunci Kerajaan Sorga. Apa yang kauikat di dunia ini akan terikat di sorga dan apa yang kaulepaskan di dunia ini akan terlepas di sorga.”
 
