@@ -1,4 +1,7 @@
-Saya dulu tidak tahu tentang arti Firman pada Matius 16:7 
+Saya dulu tidak tahu tentang arti Firman pada Matius 16:7. Saya coba mengartikan-Nya dengan pikiran Saya tidak bisa-bisa.
+
+Akhirnya kemarin Sore, Saya ketemu ayat ini dan coba mengartikan-Nya lagi. Tapi kali ini karena Saya sudah dengan Bapa, maka Saya melakukan keep on asking, keep on asking, Kurang lebih 10 menit Saya berusaha sekuat tenaga akhirnya Saya dijelaskan oleh Tuhan.
+
 
 Ternyata Firman Tuhan bahwa Tuhan akan mendirikan jemaat diatas batu karang yang tertulis pada pada Matius 16:7 adalah artinya Simon Petrus akan dijadikan Tuhan Yesus sebagai gembala domba-Nya?
 
