@@ -1,7 +1,7 @@
 Ayat yang akan dibahas di Artikel ini adalah Matius 16:18-19:
 
-18 Dan Aku pun berkata kepadamu: Engkau adalah Petrus dan di atas batu karang ini Aku akan mendirikan jemaat-Ku dan alam maut tidak akan menguasainya.
-19 Kepadamu akan Kuberikan kunci Kerajaan Sorga. Apa yang kauikat di dunia ini akan terikat di sorga dan apa yang kaulepaskan di dunia ini akan terlepas di sorga.”
+> 18 Dan Aku pun berkata kepadamu: Engkau adalah Petrus dan di atas batu karang ini Aku akan mendirikan jemaat-Ku dan alam maut tidak akan menguasainya.
+> 19 Kepadamu akan Kuberikan kunci Kerajaan Sorga. Apa yang kauikat di dunia ini akan terikat di sorga dan apa yang kaulepaskan di dunia ini akan terlepas di sorga.”
 
 Oke, untuk memahaminya, Kita akan membagi Firman kedalam 3 bagian dan menjelaskannya, yaitu sebagai berikut:
 1. Ayat 18-a: Dan Aku pun berkata kepadamu: Engkau adalah Petrus dan di atas batu karang ini Aku akan mendirikan jemaat-Ku.
@@ -20,7 +20,7 @@ Menguasai disini jika di terjemahkan ke dalam bahasa inggris menurut versi KJV a
 
 3. Penjelasan ayat 19: Kepadamu akan Kuberikan kunci Kerajaan Sorga. Apa yang kauikat di dunia ini akan terikat di sorga dan apa yang kaulepaskan di dunia ini akan terlepas di sorga.
 
-Lagi, Tuhan mengajari Saya bahwa ini artinya Simon bisa memasukkan ke Sorga atau ke neraka siapa saja dan ada hubungan dengan cerita Ananias dan Safira sebagai Bukti nyatanya. Jika dunia di hilangkan, maka hanya tinggal 2 pilihan tujuan bagi Roh, yaitu neraka dan Sorga, maka apa yang terlepas dari Sorga pasti ke neraka. Ananias dan Safira ini melakukan dosa, yaitu membohongi Roh Kudus yang ada pada Simon, maka Simon melepaskannya dari Sorga dan dengan kata lain mengirim roh mereka ke neraka dan konsekuensinya mereka mati. Ini adalah bukti bahwa Simon bisa melepaskan apa yang di dunia dan apa yang dilepaskannya itu juga terlepas dari Sorga.
+Lagi, Tuhan mengajari Saya bahwa ini ada hubungan dengan cerita Ananias dan Safira dan artinya Simon bisa memasukkan ke Sorga atau ke neraka siapa saja dan cerita mereka sebagai Bukti nyatanya. Jika dunia di hilangkan, maka hanya tinggal 2 pilihan tujuan bagi Roh, yaitu neraka dan Sorga, maka apa yang terlepas dari Sorga pasti ke neraka. Ananias dan Safira ini melakukan dosa, yaitu membohongi Roh Kudus yang ada pada Simon, maka Simon melepaskannya dari Sorga dan dengan kata lain mengirim roh mereka ke neraka dan konsekuensinya mereka mati. Ini adalah bukti bahwa Simon bisa melepaskan apa yang di dunia dan apa yang dilepaskannya itu juga terlepas dari Sorga.
 
 Sekarang setelah penjelasan Firman itu, Kita tentu ingin tahu apakah rencana Tuhan Yesus menjadikan gembala domba atau penatua jemaat tergenapi atau terjadi? Ya, tergenapi. Tidak ada rencana Tuhan Yesus gagal. Bukankah Dari Kisah Para Rasul 1 sampai , Simon selalu menonjol disitu? Mulai dari Ia menjelaskan kenapa para jemaat berbahasa Roh, menghakimi Ananias dan Safira? 
 
