@@ -3,8 +3,8 @@ Ayat yang akan dibahas di Artikel ini adalah Matius 16:18-19:
 > 18 Dan Aku pun berkata kepadamu: Engkau adalah Petrus dan di atas batu karang ini Aku akan mendirikan jemaat-Ku dan alam maut tidak akan menguasainya.
 > 19 Kepadamu akan Kuberikan kunci Kerajaan Sorga. Apa yang kauikat di dunia ini akan terikat di sorga dan apa yang kaulepaskan di dunia ini akan terlepas di sorga.”
 
-Oke, untuk memahaminya, Kita akan membagi Firman kedalam 3 bagian dan menjelaskannya, yaitu sebagai berikut:
-1. Ayat 18-a: Dan Aku pun berkata kepadamu: Engkau adalah Petrus dan di atas batu karang ini Aku akan mendirikan jemaat-Ku.
+Oke, untuk memahaminya, Kita akan membagi Firman itu kedalam 3 bagian dan menjelaskannya per bagian, yaitu sebagai berikut:
+1. Bagian ayat 18-a: Dan Aku pun berkata kepadamu: Engkau adalah Petrus dan di atas batu karang ini Aku akan mendirikan jemaat-Ku.
 Ini artinya diatas Simon, yang diberi gelar baru oleh Tuhan: batu karang, akan didirikan jemaat Tuhan kelak. Kenapa gelarnya: harus batu karang? Tuhan mengajari Saya bahwa, ini ada hubungan dengan Firman yang dikatakan Tuhan Yesus di Matius 6:24-26:
 
 > 24”Setiap orang yang mendengar perkataan-Ku ini dan melakukannya, ia sama dengan orang yang bijaksana, yang mendirikan rumahnya di atas batu. 25Kemudian turunlah hujan dan datanglah banjir, lalu angin melanda rumah itu, tetapi rumah itu tidak rubuh sebab didirikan di atas batu. 26Tetapi setiap orang yang mendengar perkataan-Ku ini dan tidak melakukannya, ia sama dengan orang yang bodoh, yang mendirikan rumahnya di atas pasir. 
@@ -14,11 +14,11 @@ Jadi, batu karang itu adalah artinya sesuatu yang tidak rubuh meski serangan ter
 Jadi, gelar batu karang itu adalah istilah bukan benda fisik, yang diberikan kepada Simon saat cerita ini terjadi.
 
 
-2. Ayat 18-b: dan alam maut tidak akan menguasainya.
+2. Bagian yat 18-b: dan alam maut tidak akan menguasainya.
 Alam maut disini jika di terjemahkan ke dalam bahasa inggris menurut versi KJV adalah: gate of hell. 
 Menguasai disini jika di terjemahkan ke dalam bahasa inggris menurut versi KJV adalah: prevail, yang artinya menyerong, menguasai atau menggagahi. Arti dari Firman ini adalah tempat neraka tidak akan bisa menang atas jemaat ini. Tuhan mengajari Saya bahwa buktinya: Ketika Simon disidang, para ahli taurat tidak bisa menguasai atau memaksa Simon untuk bungkam dan tidak memberitakan kesaksian tentang Tuhan Yesus dan membendung Mereka melakukan itu, malahan orang yang percaya semakin bertambah-tambah, dari 300 orang, 500 orang dan terus meningkat. Juga semua mereka tidak ada yang binasa bukan?
 
-3. Penjelasan ayat 19: Kepadamu akan Kuberikan kunci Kerajaan Sorga. Apa yang kauikat di dunia ini akan terikat di sorga dan apa yang kaulepaskan di dunia ini akan terlepas di sorga.
+3. Bagian ayat 19: Kepadamu akan Kuberikan kunci Kerajaan Sorga. Apa yang kauikat di dunia ini akan terikat di sorga dan apa yang kaulepaskan di dunia ini akan terlepas di sorga.
 
 Lagi, Tuhan mengajari Saya bahwa ini ada hubungan dengan cerita Ananias dan Safira dan artinya Simon bisa memasukkan ke Sorga atau ke neraka siapa saja dan cerita mereka sebagai Bukti nyatanya. Jika dunia di hilangkan, maka hanya tinggal 2 pilihan tujuan bagi Roh, yaitu neraka dan Sorga, maka apa yang terlepas dari Sorga pasti ke neraka, dan sebaliknya. Ananias dan Safira ini melakukan dosa, yaitu membohongi Roh Kudus yang ada pada Simon, maka Simon melepaskannya dari Sorga selagi di bumi dan dengan kata lain mengirim roh mereka ke neraka dan konsekuensinya mereka mati karena persoalan hasil penjualan tanah. Ini adalah bukti bahwa Simon bisa melepaskan apa yang di dunia dan apa yang dilepaskannya itu juga terlepas dari Sorga.
 
