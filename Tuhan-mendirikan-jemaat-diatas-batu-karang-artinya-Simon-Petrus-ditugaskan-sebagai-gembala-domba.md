@@ -13,6 +13,7 @@ Jadi, batu karang itu adalah artinya sesuatu yang tidak rubuh meski serangan ter
 
 Jadi, gelar batu karang itu adalah istilah bukan benda fisik, yang diberikan kepada Simon saat cerita ini terjadi.
 
+
 2. Ayat 18-b: dan alam maut tidak akan menguasainya.
 Alam maut disini jika di terjemahkan ke dalam bahasa inggris menurut versi KJV adalah: gate of hell. 
 Menguasai disini jika di terjemahkan ke dalam bahasa inggris menurut versi KJV adalah: prevail, yang artinya menyerong atau menggagahi. Arti dari Firman ini adalah tempat neraka tidak akan bisa menang atas jemaat ini. Buktinya: para ahli taurat tidak bisa menguasai Simon untuk menyuruhnya bungkam dan tidak memberitakan kesaksian tentang Tuhan Yesus.
@@ -98,3 +99,4 @@ Di ayat ini dikatakan bahwa:
 Fakta dari :
 1. Nama Petrus artinya Batu Karang
 2. "Setiap orang yang mendengar perkataan-Ku ini dan melakukannya, [i](https://alkitab.sabda.org/verse.php?book=mat&chapter=7&verse=24#)  ia sama dengan orang yang bijaksana, yang mendirikan rumahnya di atas batu.
+***
