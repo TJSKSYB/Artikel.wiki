@@ -11,10 +11,13 @@ Ini artinya diatas Petrus, yang diberi gelar baru: batu karang, akan didirikan j
 
 Jadi, batu karang itu adalah artinya sesuatu yang tidak rubuh meski serangan terhadap rumah itu datang.
 
-Jadi, gelar batu karang itu adalah istilah bukan benda fisik.
+Jadi, gelar batu karang itu adalah istilah bukan benda fisik, yang diberikan kepada Simon saat cerita ini terjadi.
 
 2. Ayat 18-b: dan alam maut tidak akan menguasainya.
-Alam maut disini jika di terjemahkan ke dalam bahasa inggris berarti gate of hell. Menguasai disini dalam bahasa inggris versi KJV
+Alam maut disini jika di terjemahkan ke dalam bahasa inggris menurut versi KJV adalah: gate of hell. 
+Menguasai disini jika di terjemahkan ke dalam bahasa inggris menurut versi KJV adalah: prevail, yang artinya menyerong atau menggagahi. Arti dari Firman ini adalah tempat neraka tidak akan bisa menang atas jemaat ini.
+
+3. 
 
 
 Saya dulu tidak tahu tentang arti Firman pada Matius 16:7. Saya coba mengartikan-Nya dengan pikiran Saya tidak bisa-bisa. Karena Saya tidak tahu apa-apa tentang Simon Petrus. Tapi Saya sangat ingin mengetahui arti Firman ini.
