@@ -1,1 +1,3 @@
+Tahukah Kamu bahwa asal mula orang Samaria adalah setelah Israel Utara ditaklukan dan dibawa kesana berbagai bangsa lain oleh Asyur?
+
 Setelah penaklukan oleh Asyur, bangsa Asyur membawa penduduk dari berbagai bangsa ke wilayah Israel utara yang ditaklukkan, yang mengakibatkan percampuran antara penduduk Israel yang tersisa dan imigran dari bangsa lain (2 Raja-raja 17:24-41). Ini adalah asal mula dari orang Samaria.
