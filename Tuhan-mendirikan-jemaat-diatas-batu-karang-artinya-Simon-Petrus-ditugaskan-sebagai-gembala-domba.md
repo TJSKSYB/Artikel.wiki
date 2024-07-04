@@ -1,4 +1,6 @@
-Tahukah Kamu bahwa Firman Tuhan tentang Tuhan mendirikan jemaat diatas batu karang yang tertulis pada pada Matius 16:7 adalah artinya bahwa Simon Petrus ditugaskan sebagai gembala domba-Nya?
+Tahukah Kamu bahwa Firman Tuhan bahwa Tuhan akan mendirikan jemaat diatas batu karang yang tertulis pada pada Matius 16:7 adalah artinya Simon Petrus akan dijadikan Tuhan Yesus sebagai gembala domba-Nya?
+
+Mendirikan jemaat diatas batu karang ini juga berarti mendirikan jemaat diatas Simon Petrus. 
 
 Disini Saya akan share proses pengajaran Tuhan kepada Saya untuk arti Firman ini.
 
