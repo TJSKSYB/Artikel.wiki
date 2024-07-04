@@ -13,7 +13,9 @@ Ada 2 alasan kenapa batu karang besar juga adalah Simon Petrus:
 Ingat, Tuhan Yesus memberikan nama baru bagi Simon yaitu Kefas yang artinya Petrus. 
 Ia membawanya kepada Yesus. Yesus memandang dia dan berkata: "Engkau Simon, anak Yohanes, engkau akan dinamakan  Kefas (artinya: Petrus). 
 
+Jadi bisa Saya katakan bahwa nama Simon Petrus dinaik tingkatkan jadi Petra. Karena memang Tuhan berniat mendirikan jemaat diatas batu karang dan batu karang itu adalah memang benar Simon Petrus.
 
+Jadi Simon mendapat 2 nama Petra dan P
 akan didirikan jemaat Tuhan. Dengan kata lain, Simon Petrus, dijadikan Tuhan Yesus sebagai gembala, penatua, domba-Nya.
 
 Berikut kronologi Tuhan uraikan Firman ini kepada Saya:
