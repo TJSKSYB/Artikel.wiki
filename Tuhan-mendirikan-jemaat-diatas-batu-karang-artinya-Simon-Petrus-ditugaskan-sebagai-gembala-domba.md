@@ -5,9 +5,16 @@ Ayat yang akan dibahas di Artikel ini adalah Matius 16:18-19:
 
 Oke, langkah pemahamannya sebagai berikut:
 1. Ayat 18-a: Dan Aku pun berkata kepadamu: Engkau adalah Petrus dan di atas batu karang ini Aku akan mendirikan jemaat-Ku
-Ini artinya diatas Petrus, si batu karang, akan didirikan jemaat Tuhan kelak. Kenapa harus di atas batu karang? Tuhan mengajari Saya bahwa, ini ada hubungan dengan Firman yang dikatakan Tuhan Yesus di Matius 6:24-26:
+Ini artinya diatas Petrus, yang diberi gelar baru: batu karang, akan didirikan jemaat Tuhan kelak. Kenapa gelarnya: harus batu karang? Tuhan mengajari Saya bahwa, ini ada hubungan dengan Firman yang dikatakan Tuhan Yesus di Matius 6:24-26:
 
 24”Setiap orang yang mendengar perkataan-Ku ini dan melakukannya, ia sama dengan orang yang bijaksana, yang mendirikan rumahnya di atas batu. 25Kemudian turunlah hujan dan datanglah banjir, lalu angin melanda rumah itu, tetapi rumah itu tidak rubuh sebab didirikan di atas batu. 26Tetapi setiap orang yang mendengar perkataan-Ku ini dan tidak melakukannya, ia sama dengan orang yang bodoh, yang mendirikan rumahnya di atas pasir. 
+
+Jadi, batu karang itu adalah artinya sesuatu yang tidak rubuh meski serangan terhadap rumah itu datang.
+
+Jadi, gelar batu karang itu adalah istilah bukan benda fisik.
+
+2. Ayat 18-b: dan alam maut tidak akan menguasainya.
+Alam maut disini jika di terjemahkan ke dalam bahasa inggris berarti gate of hell. Menguasai disini dalam bahasa inggris versi KJV
 
 
 Saya dulu tidak tahu tentang arti Firman pada Matius 16:7. Saya coba mengartikan-Nya dengan pikiran Saya tidak bisa-bisa. Karena Saya tidak tahu apa-apa tentang Simon Petrus. Tapi Saya sangat ingin mengetahui arti Firman ini.
