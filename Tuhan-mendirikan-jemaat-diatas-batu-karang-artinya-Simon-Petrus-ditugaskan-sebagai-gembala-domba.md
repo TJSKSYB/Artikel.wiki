@@ -19,7 +19,7 @@ Menguasai disini jika di terjemahkan ke dalam bahasa inggris menurut versi KJV a
 
 3. Penjelasan ayat 19: Kepadamu akan Kuberikan kunci Kerajaan Sorga. Apa yang kauikat di dunia ini akan terikat di sorga dan apa yang kaulepaskan di dunia ini akan terlepas di sorga.
 
-Ini artinya Simon bisa memasukkan ke Sorga atau ke neraka siapa saja. Bukti nyata: Ananias dan Safira.
+Ini artinya Simon bisa memasukkan ke Sorga atau ke neraka siapa saja. Bukti nyata: Ananias dan Safira. Jika dunia di hilangkan, maka hanya tinggal 2 pilihan tujuan bagi Roh, yaitu neraka dan Sorga, maka apa yang terlepas dari Sorga pasti ke neraka. Ananias dan Safira ini melakukan dosa, yaitu membohongi Roh Kudus yang ada pada Simon, maka Simon melepaskannya dari Sorga dan dengan kata lain mengirim mereka ke neraka.
 
 Sekarang setelah penjelasan Firman itu, Kita tentu ingin tahu apakah rencana Tuhan Yesus tergenapi atau terjadi?
 
