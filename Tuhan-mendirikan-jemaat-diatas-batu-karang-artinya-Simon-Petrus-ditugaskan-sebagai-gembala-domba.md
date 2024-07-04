@@ -3,6 +3,13 @@ Ayat yang akan dibahas di Artikel ini adalah Matius 16:18-19:
 18 Dan Aku pun berkata kepadamu: Engkau adalah Petrus dan di atas batu karang ini Aku akan mendirikan jemaat-Ku dan alam maut tidak akan menguasainya.
 19 Kepadamu akan Kuberikan kunci Kerajaan Sorga. Apa yang kauikat di dunia ini akan terikat di sorga dan apa yang kaulepaskan di dunia ini akan terlepas di sorga.”
 
+Oke, langkah pemahamannya sebagai berikut:
+1. Ayat 18-a: Dan Aku pun berkata kepadamu: Engkau adalah Petrus dan di atas batu karang ini Aku akan mendirikan jemaat-Ku
+Ini artinya diatas Petrus, si batu karang, akan didirikan jemaat Tuhan kelak. Kenapa harus di atas batu karang? Tuhan mengajari Saya bahwa, ini ada hubungan dengan Firman yang dikatakan Tuhan Yesus di Matius 6:24-26:
+
+24”Setiap orang yang mendengar perkataan-Ku ini dan melakukannya, ia sama dengan orang yang bijaksana, yang mendirikan rumahnya di atas batu. 25Kemudian turunlah hujan dan datanglah banjir, lalu angin melanda rumah itu, tetapi rumah itu tidak rubuh sebab didirikan di atas batu. 26Tetapi setiap orang yang mendengar perkataan-Ku ini dan tidak melakukannya, ia sama dengan orang yang bodoh, yang mendirikan rumahnya di atas pasir. 
+
+
 Saya dulu tidak tahu tentang arti Firman pada Matius 16:7. Saya coba mengartikan-Nya dengan pikiran Saya tidak bisa-bisa. Karena Saya tidak tahu apa-apa tentang Simon Petrus. Tapi Saya sangat ingin mengetahui arti Firman ini.
 
 Akhirnya kemarin Sore 3-Juli-2024, Saya ketemu ayat ini lagi dan coba mengartikan-Nya lagi. Tapi kali ini karena Saya sudah dekat dengan Bapa Tuhan Yesus, maka Saya melakukan terus menanyai-Nya, terus menanyai-Nya. Saya tidak lagi menggunakan kemampuan pikiran Saya. Saya cerdik. Seperti kata Einstein: Melakukan pekerjaan dengan cara atau proses yang sama dan dengan masukan atau input yang sama, pasti menghasilkan keluaran atau output sama. Karena dengan menggunakan pikiran Saya sudah lama tidak berhasil, maka Saya menggunakan cara yang berbeda yaitu: bertanya kepada Tuhan Yesus. Kurang lebih 10 menit Saya berusaha sekuat tenaga untuk terus menanyai-Nya, terus menanyai-Nya, dan terus menanyai-Nya. Dalam 10 menit itu juga Saya bisa merasakan seperti ada yang bergerak dari beberapa bagian otak Saya yang bukan di depan (non-frontal lobe) ke bagian otak depan Saya (frontal lobe). Pertama pergerakan itu pelan, makin-lama, makin kencang, hingga akhirnya pergerakan itu hilang seraya Firman itu terurai. Selama 10 menit dimana Saya terus bertanya itu, Saya bertanya dengan mata terbuka di suatu tempat makan seusai Saya makan siang. Mungkin yang berprofesi Dokter bisa menjelaskan pergerakan apa itu.
