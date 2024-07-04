@@ -1,6 +1,6 @@
 Saya dulu tidak tahu tentang arti Firman pada Matius 16:7. Saya coba mengartikan-Nya dengan pikiran Saya tidak bisa-bisa.
 
-Akhirnya kemarin Sore, Saya ketemu ayat ini dan coba mengartikan-Nya lagi. Tapi kali ini karena Saya sudah dengan Bapa, maka Saya melakukan keep on asking, keep on asking, Kurang lebih 10 menit Saya berusaha sekuat tenaga keep on asking, keep on asking, k akhirnya Saya dijelaskan oleh Tuhan.
+Akhirnya kemarin Sore, Saya ketemu ayat ini lagi dan coba mengartikan-Nya lagi. Tapi kali ini karena Saya sudah dekat dengan Bapa, maka Saya melakukan terus menanyai-Nya, terus menanyai-Nya. Saya tidak lagi menggunakan kemampuan pikiran Saya. Kurang lebih 10 menit Saya berusaha sekuat tenaga untuk terus menanyai-Nya, terus menanyai-Nya, dalam 10 menit itu Saya bisa merasakan seperti ada yang bergerak dari beberapa bagian otak Saya yang bukan di depan ke bagian otak depan Saya (frontal lobe). Saya terus bertanya dengan mata terbuka di suatu tempat makan dan akhirnya Saya dijelaskan oleh Tuhan, yang ditandai dengan perlahan-lahan Firman itu terurai.
 
 
 Ternyata Firman Tuhan bahwa Tuhan akan mendirikan jemaat diatas batu karang yang tertulis pada pada Matius 16:7 adalah artinya Simon Petrus akan dijadikan Tuhan Yesus sebagai gembala domba-Nya?
