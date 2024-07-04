@@ -5,7 +5,8 @@ Akhirnya kemarin Sore 3-Juli-2024, Saya ketemu ayat ini lagi dan coba mengartika
 
 Ternyata maksud Firman Tuhan bahwa Tuhan akan mendirikan jemaat diatas batu karang kelak adalah artinya Tuhan Yesus akan mendirikan jemaat diatas Simon Petrus. Loh kok kata 'batu karang' disubtitusi dengan kata atau nama 'Simon Petrus'?
 
-Ingat, Tuhan Yesus memberikan nama baru bagi Kefas m
+Ingat, Tuhan Yesus memberikan nama baru bagi Simon yaitu Kefas yang artinya Petrus. 
+Ia membawanya kepada Yesus. Yesus memandang dia dan berkata: "Engkau Simon, anak Yohanes, engkau akan dinamakan  Kefas (artinya: Petrus). 
 
 
 akan didirikan jemaat Tuhan. Dengan kata lain, Simon Petrus, dijadikan Tuhan Yesus sebagai gembala, penatua, domba-Nya.
