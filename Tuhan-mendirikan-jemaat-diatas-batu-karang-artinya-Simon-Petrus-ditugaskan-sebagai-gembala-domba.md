@@ -7,7 +7,7 @@ Oke, untuk memahaminya, Kita akan membagi Firman kedalam 3 bagian dan menjelaska
 1. Ayat 18-a: Dan Aku pun berkata kepadamu: Engkau adalah Petrus dan di atas batu karang ini Aku akan mendirikan jemaat-Ku.
 Ini artinya diatas Simon, yang diberi gelar baru oleh Tuhan: batu karang, akan didirikan jemaat Tuhan kelak. Kenapa gelarnya: harus batu karang? Tuhan mengajari Saya bahwa, ini ada hubungan dengan Firman yang dikatakan Tuhan Yesus di Matius 6:24-26:
 
-24”Setiap orang yang mendengar perkataan-Ku ini dan melakukannya, ia sama dengan orang yang bijaksana, yang mendirikan rumahnya di atas batu. 25Kemudian turunlah hujan dan datanglah banjir, lalu angin melanda rumah itu, tetapi rumah itu tidak rubuh sebab didirikan di atas batu. 26Tetapi setiap orang yang mendengar perkataan-Ku ini dan tidak melakukannya, ia sama dengan orang yang bodoh, yang mendirikan rumahnya di atas pasir. 
+> 24”Setiap orang yang mendengar perkataan-Ku ini dan melakukannya, ia sama dengan orang yang bijaksana, yang mendirikan rumahnya di atas batu. 25Kemudian turunlah hujan dan datanglah banjir, lalu angin melanda rumah itu, tetapi rumah itu tidak rubuh sebab didirikan di atas batu. 26Tetapi setiap orang yang mendengar perkataan-Ku ini dan tidak melakukannya, ia sama dengan orang yang bodoh, yang mendirikan rumahnya di atas pasir. 
 
 Jadi, batu karang itu adalah artinya sesuatu yang tidak rubuh meski serangan terhadap rumah itu datang.
 
