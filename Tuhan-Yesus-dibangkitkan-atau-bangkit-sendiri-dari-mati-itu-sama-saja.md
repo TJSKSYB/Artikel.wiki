@@ -4,6 +4,7 @@ Yoh 10:30 Aku dan Bapa adalah satu. Dan ini Kita sebut dan ingat sebagai fakta p
 
 Kita tahu bahwa ada 2 perbedaan cara pandang yaitu antara Simon Petrus dan Paulus terhadap Yohanes. 
 1. Simon Petrus dan Paulus mengatakan, Yesus dibangkitkan:
+
 1.1 Berikut contoh perkataan Simon Petrus pada KIS 2:24:
 Kisah Para Rasul 2:24: **Tetapi Tuhan membangkitkan Dia** dengan melepaskan Dia dari sengsara maut, karena tidak mungkin Ia tetap berada dalam kuasa maut itu. 
 
