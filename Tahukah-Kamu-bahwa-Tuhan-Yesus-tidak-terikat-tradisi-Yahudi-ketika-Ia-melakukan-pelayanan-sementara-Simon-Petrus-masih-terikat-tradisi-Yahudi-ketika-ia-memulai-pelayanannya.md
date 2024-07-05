@@ -12,6 +12,7 @@ Yesus dan Petrus memiliki latar belakang dan misi yang berbeda dalam konteks wak
 Kisah Para Rasul 11:7-8
 Lalu aku mendengar suara berkata kepadaku: Bangunlah, hai Petrus, sembelihlah dan makanlah! 8Tetapi aku berkata: Tidak, Tuhan, tidak, sebab belum pernah sesuatu yang haram dan yang tidak tahir masuk ke dalam mulutku. 9Akan tetapi untuk kedua kalinya suara dari sorga berkata kepadaku: Apa yang dinyatakan halal oleh Allah, tidak boleh engkau nyatakan haram! 
 
-Tuhan mengatakan bukan makanan yang membuat haram, karena makanan itu akan keluar ke jamban. Tapi yang membuat najis adalah isi hatinya yang keluar dari mulutnya. Ja
+Tuhan mengatakan bukan makanan yang membuat haram, karena makanan itu akan keluar ke jamban. Tapi yang membuat najis adalah isi hatinya yang keluar dari mulutnya. Jadi semua makanan tidak ada yang membuat haram dan artinya adalah halal.
 
+Matius 15: 11 Dengar dan camkanlah: bukan yang masuk ke dalam mulut yang menajiskan orang, melainkan yang keluar dari mulut, itulah yang menajiskan orang.”
 
